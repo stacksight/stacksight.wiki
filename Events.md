@@ -22,5 +22,5 @@
   |key|taxonomy|
   |font|fa-pie-chart|
   |color|#de1b16|
-}}}
+
 #### Page
