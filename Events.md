@@ -5,7 +5,7 @@ array(
 	'object_type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
 	'object_subtype',	// Article, Page, Image. May not be applicable
 	'object_id',		// id of the object. May not be applicable
-	'object_desc',		// the description of an event, allows HTML "a", "img", "div", "span", "br" tags (cause could contain links, images)
+	'object_desc',		// the description of an event, allows HTML "a" tag (cause could contain links)
 	'object_url',		// a url of causing object, for example a url of the post. May not be applicable
 	'object_data'		// an array, optional, could contain data for image and other widgets
 )
