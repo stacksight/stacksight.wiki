@@ -19,7 +19,8 @@
 	'type',		: 'File',
 	'subtype',	: 'image',
 	'id',		: 255,
-	'desc',		: '<a href="#">Lior Kesos</a> has uploaded an image in <a href="#">cool post</a>',
+	'url'		: 'http://example.com/user/cool-post',
+	'desc',		: '<a href="http://example.com/user/lior1">Lior Kesos</a> has uploaded an image in <a href="http://example.com/user/cool-post">cool post</a>',
 	'data'		: {
 		'file_name' : 'origin name of image!',
 		'type'		: 'image/png',
