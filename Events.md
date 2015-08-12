@@ -20,7 +20,7 @@ array(
 	'object_desc',		=> '<a href="#">Lior</a> has uploaded an image in <a href="#">cool post</a>'
 	'object_data'		=> array(
 		'file_name' => 'origin name of image!',
-		'type'		=> 'image/png',
+		'type'		=> 'image/png', // image mime
 		'size'		=> 357654, // size in bytes!
 		'url'		=> 'http://example.com/cool_img.png',
 	)
