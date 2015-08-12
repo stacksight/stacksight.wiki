@@ -20,7 +20,7 @@
 | cron | fa-cogs | #b9fb39 |
 | content | fa-file-text | #8FD5FF |
 
-There will be also subtypes with their styling. For example: Content, can be an article or page.
+There will be also some subtypes with their styling. For example: Content, can be an article or page.
 
 ## Design
 
