@@ -21,7 +21,7 @@ array(
 	'object_data'		=> array(
 		'file_name' => 'origin name of image!',
 		'type'		=> 'image/png',
-		'size'		=> 357654 // size in bytes!,
+		'size'		=> 357654, // size in bytes!
 		'url'		=> 'http://example.com/cool_img.png',
 	)
 )
