@@ -19,7 +19,7 @@
 	'type',		: 'File',
 	'subtype',	: 'image',
 	'id',		: 255,
-	'desc',		: '<a href="#">Lior</a> has uploaded an image in <a href="#">cool post</a>',
+	'desc',		: '<a href="#">Lior Kesos</a> has uploaded an image in <a href="#">cool post</a>',
 	'data'		: {
 		'file_name' : 'origin name of image!',
 		'type'		: 'image/png',
