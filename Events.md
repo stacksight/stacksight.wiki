@@ -1,3 +1,31 @@
+## A new data structure for events
+```PHP
+array(
+	'action',			// 'created', 'deleted', 'updated', 'added', 'activated', 'deactivated', 'accessed', 'file_updated', 'logged_in', 'logged_out', 'wrong_password', 'installed', etc...
+	'object_type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
+	'object_subtype',	// Article, Page, Image. May not be applicable
+	'object_id',		// id of the object. May not be applicable
+	'object_desc',		// the description of an event, allows HTML "a", "img", "div", "span", "br" tags (cause could contain links, images)
+	'object_url',		// a url of causing object, for example a url of the post. May not be applicable
+	'object_data'		// an array, optional, could contain data for image and other widgets
+)
+```
+### Example for object_subtype = 'image'
+```php
+array(
+	'action',			=> 'uploaded'
+	'object_type',		=> 'File',
+	'object_subtype',	=> 'image',
+	'object_id',		=> 255,
+	'object_desc',		=> '<a href="#">Lior</a> has uploaded an image in <a href="#">cool post</a>'
+	'object_data'		=> array(
+		'file_name' => 'origin name of image!',
+		'type'		=> 'image/png',
+		'size'		=> 357654 // size in bytes!,
+		'url'		=> 'http://example.com/cool_img.png',
+	)
+)
+```
 
 ## Status
 
@@ -25,6 +53,4 @@ There will be also some subtypes with their styling. For example: Content, can b
 ## Design
 
 ![event design](https://www.evernote.com/shard/s4/sh/31acd56c-f475-4cc8-9d0c-8ba9f09613e2/bfe109e7854d5b115503b36a2d3b085d/deep/0/(2)-Stack-Sight-Preview-Mode---InVision.png)
-
-
 
