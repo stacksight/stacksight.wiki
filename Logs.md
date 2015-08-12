@@ -1,6 +1,6 @@
 | Project  |   Dependency   |      Status     | Documentation |
 |----------|:-------------:|:----------|------:|
-| Wordpress |  php-sdk |  [[wordpress docs]]|
-| Drupal |    php-sdk  |  x  |x|
-| Mean.io | npm |    x |x|
-| Meteor | npm |x |x|
+| Wordpress |  php-sdk |Alpha|  [[wordpress docs]]|
+| Drupal |    php-sdk  |  Alpha  |x|
+| Mean.io | npm |    Beta |x|
+| Meteor | npm |Alpha |x|
