@@ -13,12 +13,12 @@
 | Key  |       Font     | Color |
 |----------|:----------|------:|
 | taxonomy | fa-pie-chart |#de1b16|
-| user |     ||
-| settings |     ||
-| image |     ||
-| file| ||
-| post| ||
-|page|||
+| user | fa-user | #8664aa |
+| settings | fa-cog | #fbe939 |
+| image | fa-picture-o | #de8628 |
+| file| fa-file-o | #394bfb |
+| cron | fa-cogs | #b9fb39 |
+| content | fa-file-text | #8FD5FF |
 
 ## Design
 
