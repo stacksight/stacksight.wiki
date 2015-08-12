@@ -7,6 +7,14 @@
 
 ## Events types
 
+| Key  |       Font     | Color |
+|----------|:----------|------:|
+| taxonomy | fa-pie-chart |#de1b16|
+| Drupal | Alpha    |[[Drupal events]]|
+| Mean.io | Beta    |[[mean.io events]]|
+| Meteor |Alpha     |[[meteor events]]|
+
+
 #### User
 
 #### Image
@@ -18,9 +26,5 @@
 #### Content
 
 #### Taxonomy
-
-|key|taxonomy|
-|font|fa-pie-chart|
-|color|#de1b16|
 
 #### Page
