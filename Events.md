@@ -1,3 +1,5 @@
+## Status
+
 | Project  |       Status     | Documentation |
 |----------|:----------|------:|
 | Wordpress | Alpha |[[wordpress events]]|
@@ -5,7 +7,7 @@
 | Mean.io | Beta    |[[mean.io events]]|
 | Meteor |Alpha     |[[meteor events]]|
 
-## Events types
+## Types
 
 | Key  |       Font     | Color |
 |----------|:----------|------:|
