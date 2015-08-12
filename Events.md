@@ -1,14 +1,15 @@
 ## A new data structure for events
-```PHP
-array(
-	'action',			// 'created', 'deleted', 'updated', 'added', 'activated', 'deactivated', 'accessed', 'file_updated', 'logged_in', 'logged_out', 'wrong_password', 'installed', etc...
-	'object_type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
-	'object_subtype',	// Article, Page, Image. May not be applicable
-	'object_id',		// id of the object. May not be applicable
-	'object_desc',		// the description of an event, allows HTML "a" tag (cause could contain links)
-	'object_url',		// a url of causing object, for example a url of the post. May not be applicable
-	'object_data'		// an array, optional, could contain data for image and other widgets
-)
+```json
+{
+	'action',	// 'created', 'deleted', 'updated', 'added', 'activated', 'deactivated', 'accessed', 'file_updated', 'logged_in', 'logged_out', 'wrong_password', 'installed', etc...
+	'type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
+	'subtype',	// Article, Page, Image. May not be applicable
+	'id',		// id of the object. May not be applicable
+	'desc',		// the description of an event, allows HTML "a", "img", "div", "span", "br" tags (cause could contain links, images)
+	'url',		// a url of causing object, for example a url of the post. May not be applicable
+	'data'		// an array, optional, could contain data for image and other widgets
+}
+
 ```
 ### Example for object_subtype = 'image'
 ```php
