@@ -1,5 +1,5 @@
 ## A new data structure for events
-```json
+```javascript
 {
 	'action',	// 'created', 'deleted', 'updated', 'added', 'activated', 'deactivated', 'accessed', 'file_updated', 'logged_in', 'logged_out', 'wrong_password', 'installed', etc...
 	'type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
