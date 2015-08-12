@@ -7,25 +7,31 @@
 	'id',		// id of the object. May not be applicable
 	'desc',		// the description of an event, allows HTML "a", "img", "div", "span", "br" tags (cause could contain links, images)
 	'url',		// a url of causing object, for example a url of the post. May not be applicable
-	'data'		// an array, optional, could contain data for image and other widgets
+	'data',		// an array, optional, could contain data for image and other widgets
+	'user'		// user object that initiated an event
 }
 
 ```
 ### Example for object_subtype = 'image'
-```php
-array(
-	'action',			=> 'uploaded'
-	'object_type',		=> 'File',
-	'object_subtype',	=> 'image',
-	'object_id',		=> 255,
-	'object_desc',		=> '<a href="#">Lior</a> has uploaded an image in <a href="#">cool post</a>'
-	'object_data'		=> array(
-		'file_name' => 'origin name of image!',
-		'type'		=> 'image/png', // image mime
-		'size'		=> 357654, // size in bytes!
-		'url'		=> 'http://example.com/cool_img.png',
-	)
-)
+```javascript
+{
+	'action',	: 'uploaded'
+	'type',		: 'File',
+	'subtype',	: 'image',
+	'id',		: 255,
+	'desc',		: '<a href="#">Lior</a> has uploaded an image in <a href="#">cool post</a>',
+	'data'		: {
+		'file_name' : 'origin name of image!',
+		'type'		: 'image/png',
+		'size'		: 357654 // size in bytes!,
+		'url'		: 'http://example.com/cool_img.png',
+	}
+	'user'		: {
+		'nice_name' : 'Lior Kessos', // May not be applicable
+		'login'		: 'lior1',
+		'url'		: 'http://example.com/user/lior1', // profile page of the user. May not be applicable
+	}
+}
 ```
 
 ## Status
