@@ -27,8 +27,7 @@
 		'url'		: 'http://example.com/cool_img.png',
 	}
 	'user'		: {
-		'nice_name' : 'Lior Kessos', // May not be applicable
-		'login'		: 'lior1',
+		'name' : 'Lior Kessos', // Login or real name
 		'url'		: 'http://example.com/user/lior1', // profile page of the user. May not be applicable
 	}
 }
