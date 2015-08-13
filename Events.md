@@ -16,7 +16,7 @@
 ```javascript
 {
 	'action',	: 'uploaded'
-	'type',		: 'File',
+	'type',		: 'file',
 	'subtype',	: 'image',
 	'id',		: 255,
 	'url'		: 'http://example.com/user/cool-post',
