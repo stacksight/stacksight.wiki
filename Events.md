@@ -8,7 +8,9 @@
 	'desc',		// the description of an event, allows HTML "a" tag (cause could contain links)
 	'url',		// a url of causing object, for example a url of the post. May not be applicable
 	'data',		// an array, optional, could contain data for image and other widgets
-	'user'		// user object that initiated an event
+	'user',		// user object that initiated an event
+	'icon',		// font awesome icon code, if is set, that will override default styling
+	'icon_col',	// font awesome hex color code, if is set, that will override default icon color
 }
 
 ```
