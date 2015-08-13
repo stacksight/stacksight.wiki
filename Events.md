@@ -47,6 +47,8 @@
 
 ## Types
 
+**A structure of types/subtypes will be "flat"**
+
 | Type/Subtype  |       Font     | Color |
 |----------|:----------|------:|
 | taxonomy | fa-pie-chart |#de1b16|
