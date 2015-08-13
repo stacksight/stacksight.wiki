@@ -3,9 +3,9 @@
 {
 	'action',	// 'created', 'deleted', 'updated', 'added', 'activated', 'deactivated', 'accessed', 'file_updated', 'logged_in', 'logged_out', 'wrong_password', 'installed', etc...
 	'type',		// 'Attachment', 'Menu', 'Options', 'Plugin', 'Post', 'Taxonomy', 'Theme', 'User', 'Widget', 'Settings' etc...
-	'subtype',	// Article, Page, Image. May not be applicable
+	'subtype',	// article, page, image. May not be applicable
 	'id',		// id of the object. May not be applicable
-	'desc',		// the description of an event, allows HTML "a", "img", "div", "span", "br" tags (cause could contain links, images)
+	'desc',		// the description of an event, allows HTML "a" tag (cause could contain links)
 	'url',		// a url of causing object, for example a url of the post. May not be applicable
 	'data',		// an array, optional, could contain data for image and other widgets
 	'user'		// user object that initiated an event
@@ -55,7 +55,6 @@
 | cron | fa-cogs | #b9fb39 |
 | content | fa-file-text | #8FD5FF |
 
-There will be also some subtypes with their styling. For example: Content, can be an article or page.
 
 ## Design
 
