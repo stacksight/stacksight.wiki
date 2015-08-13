@@ -58,7 +58,7 @@
 | content | fa-file-text | #8FD5FF |
 
 **Important! The actual icon should be set by the key "subtype", if it is empty, then take the key "type".
-**No more the key "key" in data structure**
+**No more the key "key" in data structure, cause it is not descriptive at all**
 
 ## Design
 
