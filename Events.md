@@ -57,8 +57,8 @@
 | cron | fa-cogs | #b9fb39 |
 | content | fa-file-text | #8FD5FF |
 
-**Important! The actual icon should be set by the key "subtype", if it is empty, then take the key "type".**
-** No more the key "key" in data structure **
+**Important! The actual icon should be set by the key "subtype", if it is empty, then take the key "type".
+**No more the key "key" in data structure**
 
 ## Design
 
