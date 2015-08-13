@@ -45,7 +45,7 @@
 
 ## Types
 
-| Key  |       Font     | Color |
+| Type  |       Font     | Color |
 |----------|:----------|------:|
 | taxonomy | fa-pie-chart |#de1b16|
 | user | fa-user | #8664aa |
