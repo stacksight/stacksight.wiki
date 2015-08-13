@@ -58,6 +58,8 @@
 | file| fa-file-o | #394bfb |
 | cron | fa-cogs | #b9fb39 |
 | content | fa-file-text | #8FD5FF |
+| system | fa-cubes | #c79696 |
+| actions | fa-certificate | #fd8e00|
 
 **Important! The actual icon should be set by the key "subtype", if it is empty, then take the key "type".**
 
