@@ -5,6 +5,7 @@
 	'type',		// 'attachment', 'menu', 'options', 'plugin', 'post', 'taxonomy', 'theme', 'user', 'widget', 'settings' etc...
 	'subtype',	// article, page, image. May not be applicable
 	'id',		// id of the object. May not be applicable
+	'name',		// name of the object
 	'desc',		// the description of an event, optional, if it is set - will override default description, allows HTML "a" tag (cause could contain links)
 	'url',		// a url of causing object, for example a url of the post. May not be applicable
 	'data',		// an array, optional, could contain data for image and other widgets
