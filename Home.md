@@ -14,4 +14,5 @@ They typically are indended for webmasters, product people or site owners.
 ## [[Sessions]]
 Sessions describe the time between server side invocation - between a restart of a web server or javascript invocation
 
-
+## [[Updates]]
+Updates to core and modules odf oss
