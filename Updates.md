@@ -1,0 +1,11 @@
+```
+{
+ 'status':'updated'|''
+ 'updates':{
+     'core':{
+     },
+     'modules':{
+     }
+  }
+}
+```
