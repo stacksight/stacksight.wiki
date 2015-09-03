@@ -1,3 +1,7 @@
+#### https://api.stacksight.io/v0.1/index/updates/update
+
+The fields appId and token are required.
+
 ```javascript
 [
 	{
