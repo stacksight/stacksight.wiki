@@ -19,7 +19,7 @@ The fields appId and token are required.
 		type: 'core',
 		// status of the update;
 		// available values: 
-		// 	1 (Project is missing security update(s))
+		// 	1 (critical) - Project is missing security update(s)
 		// 	2 (Current release has been unpublished and is no longer available)
 		// 	3 (Current release is no longer supported by the project maintainer)
 		// 	4 (Project has a new release available, but it is not a security release)
