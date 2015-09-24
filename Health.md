@@ -72,7 +72,9 @@ The container holds any amount of visual widgets.
 
 ## There are following types of widgets so far:
 1. **meter** (current and max points, nice loking, encouraging to gain the points)
+
 ### Meter strusture
+
 ```javascript
 {
 	type: 'meter',
@@ -90,7 +92,9 @@ The container holds any amount of visual widgets.
 ```
 
 2. **checklist** (clearly specifies what you have and do not)
+
 ### Checklist strusture
+
 ```javascript
 {
 	type: 'checklist',
