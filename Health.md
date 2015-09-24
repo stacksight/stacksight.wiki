@@ -2,7 +2,7 @@
 [
 	{
 		type: 'security' // could be security, seo, backup
-		name: 'Security Strength Meter',
+		title: 'Security Strength Meter',
 		desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
 		// if point_max and point_cur is empty - rely only checklist
 		point_max: 470,	// max available points to gain
@@ -12,7 +12,9 @@
 		checklist: [
 			'Firewall not active',
 			'<a href="/wp-admin?plugin=stacksight">File permissions wrong</a>'
-		]
+		],
+		// plugin settings url
+		plugin_url: '/wp-admin?plugin=stacksight'
 	},
 	{
 
