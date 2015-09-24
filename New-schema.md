@@ -1,4 +1,4 @@
-Steps for creating a new schema in elstic:
+Steps for creating a new schema in elastic:
 
 1. Add the new index name in config/env/production.js ([Api Repo](https://gitlab.linnovate.net/stacksight/api)) in appsunIndexes array. (e.g. appsunIndexes: ['logs', 'events', 'sessions', 'updates', 'health'])
 
