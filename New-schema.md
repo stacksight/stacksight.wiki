@@ -6,3 +6,5 @@ Steps for creating a new schema in elstic:
 
 3. Update the mapping file (bin/mapping.sh) in [Api Repo](https://gitlab.linnovate.net/stacksight/api)
 
+4. Add the new schema in models/appsun - model name should be 'app' + schematype name (e.g. applog/appevent/appupdate)
+
