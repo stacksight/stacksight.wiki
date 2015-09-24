@@ -11,10 +11,10 @@
 		// Optional only if point_max, point_cur are not empty
 		checklist: [
 			'Firewall not active',
-			'<a href="/wp-admin?plugin=stacksight">File permissions wrong</a>'
+			'<a href="http://stacksight.io/wp-admin?plugin=stacksight">File permissions wrong</a>'
 		],
 		// plugin settings url
-		plugin_url: '/wp-admin?plugin=stacksight'
+		plugin_url: 'http://stacksight.io/wp-admin?plugin=stacksight'
 	},
 	{
 
