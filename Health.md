@@ -6,7 +6,8 @@
 		// if point_max and point_cur is empty - rely only checklist
 		point_max: 470,	// max available points to gain
 		point_cur: 35,	// current amount of the points
-		// list of notice to user of what might be undone yet, could be a link. Optional only if point_max, point_cur are not empty
+		// list of notice to user of what might be undone yet, could be a link.
+		// Optional only if point_max, point_cur are not empty
 		checklist: [
 			'Firewall not active',
 			'<a href="/wp-admin?plugin=stacksight">File permissions wrong</a>'
