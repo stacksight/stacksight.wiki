@@ -1,6 +1,7 @@
 ```javascript
 [
 	{
+		type: 'security' // could be security, seo, backup
 		name: 'Security Strength Meter',
 		desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
 		// if point_max and point_cur is empty - rely only checklist
@@ -20,4 +21,5 @@
 
 	}
 ]
+
 ```
