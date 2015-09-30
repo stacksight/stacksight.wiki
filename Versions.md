@@ -1,8 +1,8 @@
 ## Versions
-* 0.1x - events support
-* 0.2x - cron support
-* 0.3x - Update support
-* 0.4x - Health support
+* 1.1x - events support
+* 1.2x - cron support
+* 1.3x - Update support
+* 1.4x - Health support
 
 
 ## Events
