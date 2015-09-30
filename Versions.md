@@ -9,9 +9,10 @@
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
-| a  | b  | c  | d  |r | 
-|---|---|---|---|---|
-| a  | b  | v  | c  | x|
+| Post | b  | c  | d  |r | 
+| User  | b  | v  | c  | x|
+| Setting  | b  | v  | c  | x|
+
 
 ## Health 
 
