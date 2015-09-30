@@ -4,4 +4,4 @@
 * Logs
 * Updates
 * [[Health]]
-* [[Coverage]]
+* [[Versions]]
