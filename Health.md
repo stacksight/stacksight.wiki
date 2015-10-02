@@ -59,31 +59,31 @@ The container holds any amount of visual widgets.
 
 ```javascript
 {
-	type: 'checklist',
-	title: 'Security Strength Meter', 
-	desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
-	order: 2, 		// specifies the block sequence (the place in DOM). Optinal
-	group: 1, 		// specifies the group where the widget will be rendered.
-					// in this particular case "group 2" means it related to meter above
-					// so it will be within single parent DOM element4
-	checklist: [
-		{
-			state: 0, 	// 0 or 1
-			// name of the item
-			name: 'Firewall not active',
-			// Optional
-			desc: 'For information, updates and documentation'
-		},
-		{
-			state: 1, 	// 0 or 1 for completed or not the action
-			// name of the item
-			name: 'File permissions wrong',
-                        // link to activate/deactivate particular option
-                        link: 'http://stacksight.io/wp-admin?plugin=stacksight&opt1=opt'
-		},
-	],
-	// plugin secific settings url
-	plugin_url: 'http://stacksight.io/wp-admin?plugin=stacksight&dir=option-settings'
+    type: 'checklist',
+    title: 'Security Strength Meter', 
+    desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
+    order: 2,       // specifies the block sequence (the place in DOM). Optinal
+    group: 1,       // specifies the group where the widget will be rendered.
+                    // in this particular case "group 2" means it related to meter above
+                    // so it will be within single parent DOM element4
+    checklist: [
+        {
+            state: 0,   // 0 or 1
+            // name of the item
+            name: 'Firewall not active',
+            // Optional
+            desc: 'For information, updates and documentation'
+        },
+        {
+            state: 1,   // 0 or 1 for completed or not the action
+            // name of the item
+            name: 'File permissions wrong',
+            // link to activate/deactivate particular option
+            link: 'http://stacksight.io/wp-admin?plugin=stacksight&opt1=opt'
+        },
+    ],
+    // plugin secific settings url
+    plugin_url: 'http://stacksight.io/wp-admin?plugin=stacksight&dir=option-settings'
 }
 
 ```
