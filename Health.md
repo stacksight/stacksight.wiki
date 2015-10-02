@@ -71,15 +71,15 @@ The container holds any amount of visual widgets.
             state: 0,   // 0 or 1
             // name of the item
             name: 'Firewall not active',
+            // link to activate/deactivate particular option. Optional
+            link: 'http://stacksight.io/wp-admin?plugin=stacksight&opt1=opt'
             // Optional
             desc: 'For information, updates and documentation'
         },
         {
             state: 1,   // 0 or 1 for completed or not the action
             // name of the item
-            name: 'File permissions wrong',
-            // link to activate/deactivate particular option
-            link: 'http://stacksight.io/wp-admin?plugin=stacksight&opt1=opt'
+            name: 'File permissions wrong'
         },
     ],
     // plugin secific settings url
