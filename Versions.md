@@ -18,6 +18,6 @@
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
-| Security  |   | (1.41) partial  |   | | 
+| Security  |   | (1.42) partial  |   | | 
 | SEO  |   |   |   | |
-| Backup  |   |   |   | |
+| Backup  | unverified   |   |   | |
