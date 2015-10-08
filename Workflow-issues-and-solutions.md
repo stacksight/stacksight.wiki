@@ -8,7 +8,7 @@
 * Merge conflicts
 	+ that would be great an author of a commit was asked about which lines shoube be taken info account. Cause now we have problems with new code overridings which forces to loose the time again.
 * Commits messages
-	+ We shold not use a messages for git commit like: "fix", "fixes", "error" etc. Message should be more meaningful, cause we won't find out if real problems start comming
+	+ We should not use a messages for git commit like: "fix", "fixes", "error" etc. Message should be more meaningful, cause we won't find out if real problems start comming
 
 ## Dev enviroment
 * do we have that one?
