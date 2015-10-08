@@ -1,7 +1,8 @@
 ## Stacksight
 
 * [[Events]]
-* Logs
-* Updates
+* [[Logs]]
+* [[Updates]]
 * [[Health]]
 * [[Versions]]
+* [[Workflow issues and solutions]]
