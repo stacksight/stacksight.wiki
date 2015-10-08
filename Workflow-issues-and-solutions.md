@@ -6,7 +6,7 @@
 	+ any activity related to new functionality or experiments is doing only with Features (see git flow) - NO new custom branches
 	+ any activity related to fixing unwanted state of production is doing only with Hostfixes (see git flow) - NO new custom branches
 * Merge conflicts
-	+ that would be great an author of a commit was asked about which lines shoube be taken info account. Cause now we have problems with new code overridings which forces to loose the time again.
+	+ that would be great an author of a commit was asked about which lines should be taken info account. Cause now we have problems with new code overridings which force us to loose the time again.
 * Commits messages
 	+ We should not use some messages for git commit like: "fix", "fixes", "error" etc. Message should be more meaningful, cause we won't find out if real problems start comming
 
