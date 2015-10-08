@@ -1,0 +1,22 @@
+## Git flow
+
+* Understanding Git Flow
+	+ please [read this philosophy] (www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+	+ and [this cheets] (danielkummer.github.io/git-flow-cheatsheet/index.html)
+	+ any activity related to new functionality or experiments is doing only with Features (see git flow) - NO new custom branches
+	+ any activity related to fixing unwanted state of production is doing only with Hostfixes (see git flow) - NO new custom branches
+* Merge conflicts
+	+ that would be great an author of a commit was asked about which lines shoube be taken info account. Cause now we have problems with new code overridings which forces to loose the time again.
+
+## Dev enviroment
+* do we have that one?
+* as we have distributed request taking system - there should be a way of debugging, otherwise where is no way to know something works
+
+## Envs setups
+
+### Git flow branches and naming conventions
+* master - production enviroment
+* develop - development enviroment
+* feature - for features
+* release - for releases
+* hotfix -  for hot fixes
