@@ -25,4 +25,4 @@
 
 ## Other
 ### JavaScript 3-rd party code using
-It is not a good idea to write in `bower.json` vertion `latest`. We should write the version we are currently working on, otherwise we have what we have - spending dozen of time on project installation figuring out why it is not working after 6 month.
+It is not a good idea to write in `bower.json` version `latest`. We should write the version we are currently working on, otherwise we have what we have - spending dozen of time on project installation figuring out why it is not working after 6 month.
