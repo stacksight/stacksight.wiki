@@ -9,7 +9,7 @@
 
 || Drupal  |  Wordpress  |  Mean  |  Meteor |
 |:---|---:|---:|---:|---:|
-| **Posts**<br/>Created, Updated, Deleted | cud ||| cud |
+| **Posts**<br/>Created, Updated, Deleted | [CRUDP](https://www.evernote.com/shard/s4/sh/4662a2e7-4acc-46a2-9f27-80af97b022d3/62512616140dbb885a922aa280fa5dfe/deep/0/Stacksight---Stacksight.png) ||| cud |
 | **Pages**<br/>Created, Updated, Deleted|||||
 | **Custom Post Type**<br/>Created, Updated, Deleted|||||
 | **Tags**<br/>Created, Edited, Deleted|||||
