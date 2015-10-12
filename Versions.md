@@ -8,7 +8,7 @@
 ## Events
 
 || Drupal  |  Wordpress  |  Mean  |  Meteor |
-|---:|---:|---:|---:|---:|
+|:---|---:|---:|---:|---:|
 | Posts - Created, Updated, Deleted | cud ||| cud |
 |Pages - Created, Updated, Deleted|||||
 |Custom Post Type - Created, Updated, Deleted|||||
