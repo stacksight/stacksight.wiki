@@ -8,6 +8,7 @@
 ## Events
 
 |foo|bar|
+|---:|----:|
 |1|2|
 
 || Drupal  |  Wordpress  |  Mean  |  Meteor |
