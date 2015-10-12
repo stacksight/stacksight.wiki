@@ -9,10 +9,10 @@
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
-| Post |  X |   |   | | 
-| User  |   |   |   | |
+| Post |  X |   |   | X | 
+| User  |   |   |   | X |
 | Setting  |   |   |   | |
-|image|||||
+|image|||| X |
 
 
 
