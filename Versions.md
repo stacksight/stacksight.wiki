@@ -11,7 +11,7 @@
 |:---|---:|---:|---:|---:|
 | **Posts** - Created, Updated, Deleted | cud ||| cud |
 | **Pages** - Created, Updated, Deleted|||||
-| **Custom Post Type** - Created, Updated, Deleted|||||
+| **Custom Post Type**<br/>Created, Updated, Deleted|||||
 | **Tags** - Created, Edited, Deleted|||||
 | **Categories** - Created, Edited, Deleted|||||
 | **Taxonomies** - Created, Edited, Deleted|||||
