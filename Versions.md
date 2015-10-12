@@ -9,22 +9,22 @@
 
 || Drupal  |  Wordpress  |  Mean  |  Meteor |
 |:---|---:|---:|---:|---:|
-| **Posts** - Created, Updated, Deleted | cud ||| cud |
-| **Pages** - Created, Updated, Deleted|||||
+| **Posts**<br/>Created, Updated, Deleted | cud ||| cud |
+| **Pages**<br/>Created, Updated, Deleted|||||
 | **Custom Post Type**<br/>Created, Updated, Deleted|||||
-| **Tags** - Created, Edited, Deleted|||||
-| **Categories** - Created, Edited, Deleted|||||
-| **Taxonomies** - Created, Edited, Deleted|||||
-| **Comments** - Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|||||
-|**Media** - Uploaded, Edited, Deleted||||UED|
-|**Users** - Login, Logout, Login has failed, Update profile, Registered and Deleted||||lin,lout|
-|**Plugins** - Installed, Updated, Activated, Deactivated, Changed|||||
-|**Themes** - Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
-|**Widgets** - Added to a sidebar / Deleted from a sidebar, Order widgets|||||
-|**Menus** - A menu is being Created, Updated, Deleted|||||
-|**Setting** - General, Writing, Reading, Discussion, Media, Permalinks|||||
-|**Options** - Can be extend by east filter|||||
-|**Export** - User download export file from the site|||||
+| **Tags**<br/>Created, Edited, Deleted|||||
+| **Categories**<br/>Created, Edited, Deleted|||||
+| **Taxonomies**<br/>Created, Edited, Deleted|||||
+| **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|||||
+|**Media**<br/>Uploaded, Edited, Deleted||||UED|
+|**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted||||lin,lout|
+|**Plugins**<br/>Installed, Updated, Activated, Deactivated, Changed|||||
+|**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
+|**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|||||
+|**Menus**<br/>A menu is being Created, Updated, Deleted|||||
+|**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|||||
+|**Options**<br/>Can be extend by east filter|||||
+|**Export**<br/>User download export file from the site|||||
 
 
 
