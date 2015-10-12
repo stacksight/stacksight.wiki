@@ -8,11 +8,23 @@
 ## Events
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
-|---|---|---|---|---|
-| Post |  X |   |   | X | 
-| User  |   |   |   | X |
-| Setting  |   |   |   | |
-|image|||| X |
+|Posts - Created, Updated, Deleted|cud|||cud|
+|Pages - Created, Updated, Deleted|||||
+|Custom Post Type - Created, Updated, Deleted|||||
+|Tags - Created, Edited, Deleted|||||
+|Categories - Created, Edited, Deleted|||||
+|Taxonomies - Created, Edited, Deleted|||||
+|Comments - Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|||||
+|Media - Uploaded, Edited, Deleted||||UED|
+|Users - Login, Logout, Login has failed, Update profile, Registered and Deleted||||lin,lout|
+|Plugins - Installed, Updated, Activated, Deactivated, Changed|||||
+|Themes - Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
+|Widgets - Added to a sidebar / Deleted from a sidebar, Order widgets|||||
+|Menus - A menu is being Created, Updated, Deleted|||||
+|Setting - General, Writing, Reading, Discussion, Media, Permalinks|||||
+|Options - Can be extend by east filter|||||
+|Export - User download export file from the site|||||
+
 
 
 
