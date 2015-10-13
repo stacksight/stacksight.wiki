@@ -18,7 +18,7 @@
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)||||
 |**Media**<br/>Uploaded, Edited, Deleted||||UED|
 |**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|||lin,lout|
-|**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|||||
+|**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|-||||
 |**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
 |**Widgets/Blocks**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|||||
 |**Menus**<br/>A menu is being Created, Updated, Deleted|-||||
