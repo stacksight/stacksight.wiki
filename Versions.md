@@ -17,7 +17,7 @@
 | **Taxonomies**<br/>Created, Edited, Deleted|||||
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|-||||
 |**Media**<br/>Uploaded, Edited, Deleted||||UED|
-|**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted||||lin,lout|
+|**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|||lin,lout|
 |**Plugins**<br/>Installed, Updated, Activated, Deactivated, Changed|||||
 |**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
 |**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|||||
