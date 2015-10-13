@@ -21,7 +21,7 @@
 |**Plugins**<br/>Installed, Updated, Activated, Deactivated, Changed|||||
 |**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
 |**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|||||
-|**Menus**<br/>A menu is being Created, Updated, Deleted|||||
+|**Menus**<br/>A menu is being Created, Updated, Deleted|-||||
 |**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|||||
 |**Options**<br/>Can be extend by east filter|||||
 |**Export**<br/>User download export file from the site|||||
