@@ -15,7 +15,7 @@
 | **Tags**<br/>Created, Edited, Deleted|||||
 | **Categories**<br/>Created, Edited, Deleted|||||
 | **Taxonomies**<br/>Created, Edited, Deleted|||||
-| **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|-||||
+| **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)||||
 |**Media**<br/>Uploaded, Edited, Deleted||||UED|
 |**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|||lin,lout|
 |**Plugins**<br/>Installed, Updated, Activated, Deactivated, Changed|||||
