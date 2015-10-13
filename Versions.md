@@ -12,14 +12,14 @@
 | **Posts**<br/>Created, Updated, Deleted, Promoted, Sticked | [CUDPS](http://dl1.joxi.net/drive/0010/2551/719351/151013/a582ba07ab.png) ||| cud |
 | **Pages**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/607a77b4ad.png)||||
 | **Custom Post Type**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/063569c326.png)||||
-| **Tags**<br/>Created, Edited, Deleted|||||
+| **Tags**<br/>Created, Edited, Deleted|[Have errors]||||
 | **Categories**<br/>Created, Edited, Deleted|||||
 | **Taxonomies**<br/>Created, Edited, Deleted|-||||
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)||||
 |**Media**<br/>Uploaded, Edited, Deleted||||UED|
 |**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|||lin,lout|
 |**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|-||||
-|**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|||||
+|**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|[Have errors]||||
 |**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|X||||
 |**Menus**<br/>A menu is being Created, Updated, Deleted|-||||
 |**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|||||
