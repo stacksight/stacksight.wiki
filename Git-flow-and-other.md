@@ -10,12 +10,19 @@
 * Commits messages
 	+ We should not use some messages for git commit like: "fix", "fixes", "error" etc. Message should be more meaningful, cause we won't find out if real problems start comming
 
-### Git flow branches and naming conventions
+### Branches and naming conventions
 * master - production enviroment
 * develop - development enviroment
 * feature - for features
 * release - for releases
 * hotfix -  for hot fixes
+
+### Command line cheats
+![Git flow command line cheats](http://dl2.joxi.net/drive/0000/3172/44132/151014/9dfdf14fc4.jpg)
+
+### GUI programms
+* [windows, mac](https://www.sourcetreeapp.com)
+* [linux](http://www.syntevo.com/smartgit) free for non-commercial use
 
 ## Other
 ### JavaScript 3-rd party code using
