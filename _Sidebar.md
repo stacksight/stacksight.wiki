@@ -5,4 +5,4 @@
 * [[Updates]]
 * [[Health]]
 * [[Versions]]
-* [[Workflow issues and solutions]]
+* [[Git flow and other]]
