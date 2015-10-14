@@ -10,8 +10,6 @@
 * Commits messages
 	+ We should not use some messages for git commit like: "fix", "fixes", "error" etc. Message should be more meaningful, cause we won't find out if real problems start comming
 
-## Envs setups
-
 ### Git flow branches and naming conventions
 * master - production enviroment
 * develop - development enviroment
