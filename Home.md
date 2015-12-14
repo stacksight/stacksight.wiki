@@ -19,3 +19,6 @@ Updates to core and modules odf oss
 
 ## [[Health]]
 Various health (security, seo, backup metrics
+
+## [[Inventory]]
+xxx
