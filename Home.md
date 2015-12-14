@@ -21,4 +21,4 @@ Updates to core and modules odf oss
 Various health (security, seo, backup metrics
 
 ## [[Inventory]]
-xxx
+Every model or theme installed on the system 
