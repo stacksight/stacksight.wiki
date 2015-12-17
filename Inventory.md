@@ -4,7 +4,7 @@
         appId: '12345678', // or domain
         token: '1234567890',
         platform: 'drupal', // drupal, wordpress, mean, meteor, php, node,
-        [{
+        data: [{
         type: 'module', // specfied type of inventory theme | plugin | module | package
         name: 'admin_menu',
         version: '7.x-3.0-rc4',
