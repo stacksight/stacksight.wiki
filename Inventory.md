@@ -14,3 +14,20 @@
         requires: []
        }]
 }
+
+h2. data
+
+```javascript
+{
+        multisite: {
+          owner: email,
+          fs-use: // For each site it has variable of file system,
+          js/css: if css and js are compressed
+        },
+        wpml: {
+          language: en
+        }
+        
+       }]
+}
+
