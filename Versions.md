@@ -25,6 +25,7 @@
 |**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|-||||
 |**Options**<br/>Can be extend by east filter|-||||
 |**Export**<br/>User download export file from the site|X||||
+| **Logs**<br/>Errors, Warnings, Notices, Info|X|X|||
 
 
 
