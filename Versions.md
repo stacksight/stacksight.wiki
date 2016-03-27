@@ -16,8 +16,8 @@
 | **Categories**<br/>Created, Edited, Deleted|-|-|||
 | **Taxonomies**<br/>Created, Edited, Deleted|-|-|||
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)|STD|||
-|**Media**<br/>Uploaded, Edited, Deleted|[UD](http://dl1.joxi.net/drive/0010/2551/719351/151013/2ba284ab30.png)|||UED|
-|**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|||lin,lout|
+|**Media**<br/>Uploaded, Edited, Deleted|[UD](http://dl1.joxi.net/drive/0010/2551/719351/151013/2ba284ab30.png)|UD||UED|
+|**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|LIN/LOUT/UP/REG||lin,lout|
 |**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|-||||
 |**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|[Have errors]||||
 |**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|X||||
