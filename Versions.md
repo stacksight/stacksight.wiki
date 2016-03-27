@@ -9,7 +9,7 @@
 
 || Drupal  |  Wordpress  |  Mean  |  Meteor |
 |:---|---:|---:|---:|---:|
-| **Posts**<br/>Created, Updated, Deleted, Promoted, Sticked | [CUDPS](http://dl1.joxi.net/drive/0010/2551/719351/151013/a582ba07ab.png) ||| cud |
+| **Posts**<br/>Created, Updated, Deleted, Promoted, Sticked | [CUDPS](http://dl1.joxi.net/drive/0010/2551/719351/151013/a582ba07ab.png) |cud|| cud |
 | **Pages**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/607a77b4ad.png)||||
 | **Custom Post Type**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/063569c326.png)||||
 | **Tags**<br/>Created, Edited, Deleted|-||||
