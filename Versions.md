@@ -12,8 +12,8 @@
 | **Posts**<br/>Created, Updated, Deleted, Promoted, Sticked | [CUDPS](http://dl1.joxi.net/drive/0010/2551/719351/151013/a582ba07ab.png) |cud|| cud |
 | **Pages**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/607a77b4ad.png)|cud|||
 | **Custom Post Type**<br/>Created, Updated, Deleted, Promoted, Sticked| [CUDPS] (http://dl1.joxi.net/drive/0010/2551/719351/151013/063569c326.png)|-|||
-| **Tags**<br/>Created, Edited, Deleted|-||||
-| **Categories**<br/>Created, Edited, Deleted|-||||
+| **Tags**<br/>Created, Edited, Deleted|-|ced|||
+| **Categories**<br/>Created, Edited, Deleted|-|ced|||
 | **Taxonomies**<br/>Created, Edited, Deleted|-||||
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)||||
 |**Media**<br/>Uploaded, Edited, Deleted|[UD](http://dl1.joxi.net/drive/0010/2551/719351/151013/2ba284ab30.png)|||UED|
