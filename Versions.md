@@ -18,13 +18,13 @@
 | **Comments**<br/>Created, Approved, Unproved, Trashed, Untrashed, Spammed, Unspammed, Deleted|[D] (http://dl1.joxi.net/drive/0010/2551/719351/151013/45bf7fc1c4.png)|STD|||
 |**Media**<br/>Uploaded, Edited, Deleted|[UD](http://dl1.joxi.net/drive/0010/2551/719351/151013/2ba284ab30.png)|UD||UED|
 |**Users**<br/>Login, Logout, Login has failed, Update profile, Registered and Deleted|[LIN/LOUT/UP/REG] (http://dl1.joxi.net/drive/0010/2551/719351/151013/fc4a3c875b.png)|LIN/LOUT/UP/REG||lin,lout|
-|**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|-||||
-|**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|[Have errors]||||
-|**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|X||||
-|**Menus**<br/>A menu is being Created, Updated, Deleted|-||||
-|**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|-||||
-|**Options**<br/>Can be extend by east filter|-||||
-|**Export**<br/>User download export file from the site|X||||
+|**Plugins/Modules**<br/>Installed, Updated, Activated, Deactivated, Changed|-|-|||
+|**Themes**<br/>Installed, Updated, Deleted, Activated, Changed (Editor and Customizer)|[Have errors]|-|||
+|**Widgets**<br/>Added to a sidebar / Deleted from a sidebar, Order widgets|X|-|||
+|**Menus**<br/>A menu is being Created, Updated, Deleted|-|-|||
+|**Setting**<br/>General, Writing, Reading, Discussion, Media, Permalinks|-|-|||
+|**Options**<br/>Can be extend by east filter|-|-|||
+|**Export**<br/>User download export file from the site|X|-|||
 | **Logs**<br/>Errors, Warnings, Notices, Info|X|X|||
 
 
