@@ -37,3 +37,11 @@
 | Security  |   | 1.43  |   | | 
 | SEO  |   |   |   | |
 | Backup  | unverified   |   |   | |
+
+## Logs 
+
+|   | Drupal  |  Wordpress  |  Mean  |  Meteor |
+|---|---|---|---|---|
+| Security  | Error, Notice, Warnings, Info  | Error, Notice, Warnings, Info  | Access,Error, Notice, Warnings, Info  | | 
+| SEO  |   |   |   | |
+| Backup  | unverified   |   |   | |
