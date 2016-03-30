@@ -42,6 +42,6 @@
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
-| Security  | Error, Notice, Warnings, Info  | Error, Notice, Warnings, Info  | Access,Error, Notice, Warnings, Info  | | 
-| SEO  |   |   |   | |
-| Backup  | unverified   |   |   | |
+| Error  | v  | v  | v  | | 
+| Notice  | v  | v  | v  | |
+| Access  |    |   |  v | |
