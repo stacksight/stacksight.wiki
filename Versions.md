@@ -43,8 +43,9 @@
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
 | Error  | v  | v  | v  | | 
+| Warning  | v  | v  | v  | |
 | Notice  | v  | v  | v  | |
-| Access  |    |   |  v | |
+| Info  | v  | v  | v  | |
 
 ## Inventory 
 
