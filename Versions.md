@@ -45,3 +45,9 @@
 | Error  | v  | v  | v  | | 
 | Notice  | v  | v  | v  | |
 | Access  |    |   |  v | |
+
+## Inventory 
+
+|   | Drupal  |  Wordpress  |  Mean  |  Meteor |
+|---|---|---|---|---|
+| inventory  |  modules | plugins  | packages  | | 
