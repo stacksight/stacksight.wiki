@@ -51,4 +51,4 @@
 
 |   | Drupal  |  Wordpress  |  Mean  |  Meteor |
 |---|---|---|---|---|
-| inventory  |  modules | plugins  | packages  | | 
+| inventory  |  modules | plugins/themes  | packages  | | 
