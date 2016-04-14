@@ -71,3 +71,35 @@
 
 ![event design](https://www.evernote.com/shard/s4/sh/31acd56c-f475-4cc8-9d0c-8ba9f09613e2/bfe109e7854d5b115503b36a2d3b085d/deep/0/(2)-Stack-Sight-Preview-Mode---InVision.png)
 
+
+
+#### A data structure for stacksight event
+```javascript
+{
+	'action',	// 'init' , 'updated', ''
+	'type',		// 'stacksight'
+	'name',		// 'stacksight'
+	'desc',		// the description of an event, optional, if it is set - will override default description, allows HTML "a" tag (cause could contain links)
+	'url',		// a url to stacksight  settings page
+	'data' { // an array, optional, could contain data for image and other widgets
+           'stacksight': {
+                'version',
+                'features' : {
+                    'logs' : {
+                        'enable': true
+                     }
+                },
+                'variables': {
+                     'STACKSIGHT_GROUP' : 'asd',
+                     'STACKSIGHT_APP_ID' : '123',
+                     'STACKSIGHT_DEBUG' : true
+                 }
+            }    
+        } ,		
+	'user',		// user object that initiated an event. May not be applicable
+	'icon',		// font awesome icon code, if it is set - will override default styling
+	'icon_col',	// font awesome hex color code, if it is set - will override default icon color
+}
+
+```
+
