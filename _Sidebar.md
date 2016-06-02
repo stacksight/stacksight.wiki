@@ -6,3 +6,4 @@
 * [[Health]]
 * [[Versions]]
 * [[Git flow and other]]
+* [[Integrations]]
