@@ -1,2 +1,3 @@
-* []
-* []
+* [Platform]
+* [GitLab]
+* [Drone]
