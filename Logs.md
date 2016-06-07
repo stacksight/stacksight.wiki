@@ -1,3 +1,5 @@
+#### https://api.stacksight.io/v0.1/index/logs/log
+
 ## A data structure for log
 ```javascript
 {
