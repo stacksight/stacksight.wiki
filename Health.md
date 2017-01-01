@@ -98,7 +98,8 @@ The container holds any amount of visual widgets.
 	title: 'SSL validity', 
 	desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
 	bool_value: true,
-    date: 'Mar  5 23:59:59 2017 GMT',
+    from_date: 'Mar  5 23:59:59 2017 GMT',
+    to_date: 'Mar  5 23:59:59 2017 GMT',
 	// plugin secific settings url
 	plugin_url: 'http://stacksight.io/wp-admin?plugin=stacksight&dir=meter'
 }
