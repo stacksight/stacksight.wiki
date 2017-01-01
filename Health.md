@@ -87,3 +87,19 @@ The container holds any amount of visual widgets.
 }
 
 ```
+
+3\. **bool** (true of false values)
+
+### Bool structure
+
+```javascript
+{
+	type: 'bool',
+	title: 'SSL validity', 
+	desc: 'For information, updates and documentation, please visit the AIO WP Security & Firewall Plugin Page', // Optional
+	bool_value: 'true', 
+	// plugin secific settings url
+	plugin_url: 'http://stacksight.io/wp-admin?plugin=stacksight&dir=meter'
+}
+
+```
